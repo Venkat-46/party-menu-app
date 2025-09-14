@@ -1,0 +1,27 @@
+.dishList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.noResults {
+  padding: 24px;
+  text-align: center;
+  color: #777;
+}
+
+/* for larger screens show grid */
+@media (min-width: 900px) {
+  .dishList {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .dishList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

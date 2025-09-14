@@ -1,0 +1,143 @@
+/* Fullscreen overlay */
+.ingredientModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: #fff;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Modal container */
+.ingredientModal {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Bar */
+.ingredientHeader {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 12px;
+  color: #333;
+}
+
+.headerTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Scrollable content */
+.ingredientContent {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+/* Dish Preview Layout */
+.dishPreview {
+  display: flex;
+  flex-direction: row;          /* row layout always */
+  align-items: center;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.dishText {
+  flex: 1;                      /* take up all left space */
+  padding: 12px;
+}
+
+.dishTitle {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dishDesc {
+  font-size: 14px;
+  color: #555;
+  margin-top: 6px;
+}
+
+.dishImageBox {
+  flex-shrink: 0;                /* don’t shrink */
+  width: 160px;
+  height: 140px;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;     /* push image to right edge */
+}
+
+.dishImageBox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-left: 2px solid #eee;
+}
+
+/* Mobile view */
+@media (max-width: 520px) {
+  .dishImageBox {
+    width: 100px;   /* smaller image for mobile */
+    height: 120px;
+  }
+
+  .dishText {
+    padding: 10px;
+  }
+}
+
+/* Ingredients list */
+.ingredientsHeading {
+  font-size: 16px;
+  margin: 12px 0 4px;
+}
+
+.servings {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.ingredientList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ingredientList li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.ingName {
+  font-weight: 500;
+}
+
+.ingQty {
+  font-size: 13px;
+  color: #555;
+}
